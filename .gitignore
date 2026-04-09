@@ -1,0 +1,15 @@
+# Claude Code 本地設定（含個人權限設定，不同機器不同）
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 萬一憑證不小心放進來
+*.json.bak
+.env
+.env.*
+credentials*.json
+*token*.json
+*secret*.json
